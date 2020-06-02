@@ -22,7 +22,7 @@ Welcome to the acebook-HoneyBunnies wiki!
 ## Morning:
 - Created User Stories 
 - Created Entity Relationship Diagram for database
-  - Users
-  - Posts
+  - Users - refer to Model page
+  - Posts - refer to Acebook.drawio (to add link)
 
 ## Afternoon:
