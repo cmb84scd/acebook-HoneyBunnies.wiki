@@ -1,7 +1,7 @@
 # Users 
 ## Relationships:
-User has many posts
-User has many Likes
+- User has many posts
+- User has many Likes
 ## Attributes
 - id (auto)
 - created_at (auto)
@@ -13,8 +13,8 @@ User has many Likes
 
 # Posts
 ## Relationships:
-Post has one User
-Post has many Likes
+- Post has one User
+- Post has many Likes
 ## Attributes
 - id (auto)
 - created_at (auto)
@@ -23,8 +23,8 @@ Post has many Likes
 
 # Likes
 ## Relationships:
-Like has one User
-Like has one Post
+- Like has one User
+- Like has one Post
 ## Attributes
 - id (auto)
 - user_id
