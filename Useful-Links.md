@@ -4,6 +4,8 @@ https://www.railstutorial.org
 
 https://www.youtube.com/watch?v=pPy0GQJLZUM
 
+https://www.tutorialspoint.com/ruby-on-rails/index.htm
+
 ### React:
 https://reactjs.org/
 
