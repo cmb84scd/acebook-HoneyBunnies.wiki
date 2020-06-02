@@ -8,4 +8,7 @@ Welcome to the acebook-HoneyBunnies wiki!
 3. Card Wall:
    - We decided to use Git Hub Project Board (We need to update out readme file)
 4. Planning Session 
-   - 
+   - Intro to Rails 
+      - MVC
+      - Rails Console
+      - Active Record 
