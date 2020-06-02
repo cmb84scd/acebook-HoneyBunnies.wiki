@@ -8,7 +8,7 @@ Welcome to the acebook-HoneyBunnies wiki!
 2. Documenting our learning: 
    - We agreed in starting using Wiki and create a blog once we start working on the project, we aim to write every other day. 
 3. Card Wall:
-   - We decided to use Git Hub Project Board (We need to update out readme file)
+   - We decided to use Git Hub Project Board (We need to update our readme file)
 4. Planning Session 
    - Intro to Rails 
       - MVC
@@ -22,8 +22,10 @@ Welcome to the acebook-HoneyBunnies wiki!
 ### Morning:
 - Created User Stories 
 - Created Entity Relationship Diagram for database
-  - Users - refer to [User Stories page](https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/User-Stories)
-  - Posts - refer to [Model page](https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/Models)
-          - refer to Acebook.drawio (to add link)
+  - Users 
+      - Refer to [User Stories page](https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/User-Stories)
+  - Posts 
+      - Refer to [Model page](https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/Models)
+      - Refer to [Acebook.drawio](https://app.diagrams.net/#G1z56JyJ3DoXSta8DS-Y7pRynaEB4JSNL1)
 
 ### Afternoon:
