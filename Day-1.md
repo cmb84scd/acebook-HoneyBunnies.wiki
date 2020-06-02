@@ -1,0 +1,11 @@
+Welcome to the acebook-HoneyBunnies wiki!
+
+### Project Set up
+0. Team Name: Honey Bunnies
+1. Project Seed: Catriona owns the fork
+2. Documenting our learning: 
+   - We agreed in starting using Wiki and create a blog once we start working on the project, we aim to write every other day. 
+3. Card Wall:
+   - We decided to use Git Hub Project Board (We need to update out readme file)
+4. Planning Session 
+   - 
