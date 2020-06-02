@@ -1,5 +1,7 @@
 Welcome to the acebook-HoneyBunnies wiki!
 
+# Day 1
+
 ### Project Set up
 0. Team Name: Honey Bunnies
 1. Project Seed: Catriona owns the fork
@@ -12,3 +14,15 @@ Welcome to the acebook-HoneyBunnies wiki!
       - MVC
       - Rails Console
       - Active Record 
+
+---
+
+# Day 2
+
+## Morning:
+- Created User Stories 
+- Created Entity Relationship Diagram for database
+  - Users
+  - Posts
+
+## Afternoon:
