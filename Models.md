@@ -20,7 +20,6 @@ Post has many Likes
 - created_at (auto)
 - user_id
 - content
-- likes
 
 # Likes
 ## Relationships:
@@ -28,7 +27,5 @@ Like has one User
 Like has one Post
 ## Attributes
 - id (auto)
-- created_at (auto)
 - user_id
 - post_id
-
