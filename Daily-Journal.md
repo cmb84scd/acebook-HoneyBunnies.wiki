@@ -29,3 +29,5 @@ Welcome to the acebook-HoneyBunnies wiki!
       - Refer to [Acebook.drawio](https://app.diagrams.net/#G1z56JyJ3DoXSta8DS-Y7pRynaEB4JSNL1)
 
 ### Afternoon:
+- Workflow for Creating Rails Applications (Notes by Marius. Refer to RAILS_README on acebook-HoneyBunnies)
+- Workflow Diagram -Refer to [Workflow Diagram Page]()
