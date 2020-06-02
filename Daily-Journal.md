@@ -30,4 +30,4 @@ Welcome to the acebook-HoneyBunnies wiki!
 
 ### Afternoon:
 - Workflow for Creating Rails Applications (Notes by Marius. Refer to RAILS_README on acebook-HoneyBunnies)
-- Workflow Diagram -Refer to [Workflow Diagram Page]()
+- Workflow Diagram -Refer to Workflow Diagram Page on README.md
