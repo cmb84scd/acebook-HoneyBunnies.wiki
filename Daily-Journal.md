@@ -29,6 +29,6 @@ Welcome to the acebook-HoneyBunnies wiki!
       - Refer to [Acebook.drawio](https://app.diagrams.net/#G1z56JyJ3DoXSta8DS-Y7pRynaEB4JSNL1)
 
 ### Afternoon:
-- Workflow for Creating Rails Applications (Notes by Marius. Refer to RAILS_README on acebook-HoneyBunnies)
-- Workflow Diagram -Refer to Workflow Diagram Page on README.md
+- Workflow for Creating Rails Applications (Notes by Marius. Refer to [RAILS_README](https://github.com/cmb84scd/acebook-HoneyBunnies/blob/master/RAILS_README.md) on acebook-HoneyBunnies)
+- Workflow Diagram -Refer to [Workflow Diagram](https://github.com/cmb84scd/acebook-HoneyBunnies) on README.md
 - Set up Rubocop which includes the .rubocop.yml. Used [instagram](https://github.com/makersacademy/instagram-challenge) for reference with setting up.
