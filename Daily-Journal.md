@@ -84,3 +84,7 @@ I want to be able to update my posts
 Migrations/Tables modification (Added user_id as foreign key to posts table)
  - Resources 
       - [Add Foreign Key to existing table](http://www.mattmorgante.com/technology/foreignkey)
+      - To resolve:
+```
+PG::UndefinedTable: ERROR:  relation "user_id" does not exist : ALTER TABLE "posts" ADD CONSTRAINT "fk_rails_b44e87b8f9" FOREIGN KEY ("user_id_id")   REFERENCES "user_id" ("id")
+```
