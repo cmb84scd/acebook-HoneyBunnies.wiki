@@ -32,3 +32,10 @@ Welcome to the acebook-HoneyBunnies wiki!
 - Workflow for Creating Rails Applications (Notes by Marius. Refer to [RAILS_README](https://github.com/cmb84scd/acebook-HoneyBunnies/blob/master/RAILS_README.md) on acebook-HoneyBunnies)
 - Workflow Diagram -Refer to [Workflow Diagram](https://github.com/cmb84scd/acebook-HoneyBunnies) on README.md
 - Set up Rubocop which includes the .rubocop.yml. Used [instagram](https://github.com/makersacademy/instagram-challenge) for reference with setting up.
+
+# Day 3
+
+### Morning:
+
+- Set up Registration branch as a group
+   - 
