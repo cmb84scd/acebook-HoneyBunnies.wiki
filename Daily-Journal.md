@@ -83,6 +83,7 @@ I want to be able to update my posts
 
 Migrations/Tables modification (Added user_id as foreign key to posts table)
  - Resources 
+      - (https://guides.rubyonrails.org/active_record_migrations.html)
       - [Add Foreign Key to existing table](http://www.mattmorgante.com/technology/foreignkey)
       - To resolve:
 ```
