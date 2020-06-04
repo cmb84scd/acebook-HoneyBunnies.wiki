@@ -35,7 +35,52 @@ Welcome to the acebook-HoneyBunnies wiki!
 
 # Day 3
 
-### Morning:
+### Morning and Afternoon:
 
 - Set up Registration branch as a group
-   - 
+- Worked on first User Story:
+```
+As a User
+So I can create my profile
+I want to be able to sign up
+```
+- Workflow (to add)
+
+---
+# Day 4
+
+### Morning and Afternoon  (groups of three)
+
+  - Asif, Marius, Gareth implementation:
+```
+As a User
+So I can view my profile
+I want to be able to login
+```
+```
+As a User
+So that I can keep my profile secure
+I want to be able to logout
+```
+   - Cat, Ed, Paula implementation: 
+```
+As a User - (functionality available)
+So that I can express my thoughts
+I want to be able to create posts
+```
+```
+As a User
+So that I can hide my embarrassment
+I want to be able to delete my posts
+```
+```
+As a User
+So that I can win arguments online
+I want to be able to update my posts
+```
+
+### Notes: 
+
+Migrations/Tables modification (Added user_id as foreign key to posts table)
+ - Resources 
+      - [Add Foreign Key to existing table](http://www.mattmorgante.com/technology/foreignkey)
