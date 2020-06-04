@@ -6,6 +6,8 @@ https://www.youtube.com/watch?v=pPy0GQJLZUM
 
 https://www.tutorialspoint.com/ruby-on-rails/index.htm
 
+https://3rd-edition.railstutorial.org/book/log_in_log_out
+
 ### React:
 https://reactjs.org/
 
