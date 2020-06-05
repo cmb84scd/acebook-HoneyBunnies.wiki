@@ -23,3 +23,6 @@ https://thoughtbot.com/blog/how-we-test-rails-applications
 
 https://books.thoughtbot.com/assets/testing-rails.pdf
 
+### Examples :
+
+https://github.com/makersacademy/chitter_api_backend
