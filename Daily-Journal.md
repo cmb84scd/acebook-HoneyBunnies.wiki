@@ -89,3 +89,18 @@ Migrations/Tables modification (Added user_id as foreign key to posts table)
 ```
 PG::UndefinedTable: ERROR:  relation "user_id" does not exist : ALTER TABLE "posts" ADD CONSTRAINT "fk_rails_b44e87b8f9" FOREIGN KEY ("user_id_id")   REFERENCES "user_id" ("id")
 ```
+---
+# Day 5
+
+### Morning and Afternoon  (groups of three)
+
+- Asif, Marius, Gareth:
+
+1. Log in, log out implementation completed
+2. Nav Bar fully functional 
+3. Fix link so when you login it takes you to the posts page
+
+- Cat, Ed, Paula: 
+
+1. Create, Delete, Update post implementation completed
+2. Link user and posts table
