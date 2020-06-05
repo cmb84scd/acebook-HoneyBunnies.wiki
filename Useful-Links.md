@@ -13,6 +13,8 @@ https://reactjs.org/
 
 https://www.freecodecamp.org/learn/front-end-libraries/react/
 
+https://www.codecademy.com/articles/react-virtual-dom
+
 
 ### Testing : 
 https://hackernoon.com/your-guide-to-testing-in-ruby-on-rails-5-c8bd122e38ad
