@@ -104,3 +104,17 @@ PG::UndefinedTable: ERROR:  relation "user_id" does not exist : ALTER TABLE "p
 
 1. Create, Delete, Update post implementation completed
 2. Link user and posts table
+
+---
+# Day 6
+
+### Morning
+
+- Asif, Marius, Gareth:
+
+1. Nav Bar fully functional 
+2. Fix link so when you login it takes you to the posts page
+
+- Cat, Ed, Paula: 
+
+1. Link user and posts table
