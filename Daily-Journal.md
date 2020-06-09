@@ -124,7 +124,7 @@ PG::UndefinedTable: ERROR:  relation "user_id" does not exist : ALTER TABLE "p
 
 ### Morning and afternoon
 
-Solved issues/errors on features tests views files update and delete
+Solved issues/errors on features tests for the views files update and delete
 ```
     Failure/Error: click_link 'Update Post'
      
@@ -132,12 +132,12 @@ Solved issues/errors on features tests views files update and delete
        Ambiguous match, found 2 elements matching visible link "Update Post"
 ```
 ```
-all.(click_button 'Update Post').last.         ---> added
+all.(click_button 'Update Post').last.click        ---> added
 ```
 - Cat, Paula
 1. Update Wiki and Readme file requirements (morning)
 
-- Asif, Gareth
+- Asif, Gareth, Cat, Paula (afternoon)
 1. React implementation 
      - Aim: [Views Mockup](https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/Views---Mockups)
 
