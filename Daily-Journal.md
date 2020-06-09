@@ -122,7 +122,25 @@ PG::UndefinedTable: ERROR:  relation "user_id" does not exist : ALTER TABLE "p
 ---
 # Day 6
 
-### Morning
+### Morning and afternoon
 
-React implementation -
-     - Mockup 
+Solved issues/errors on features tests views files update and delete
+```
+    Failure/Error: click_link 'Update Post'
+     
+     Capybara::Ambiguous:
+       Ambiguous match, found 2 elements matching visible link "Update Post"
+```
+```
+all.(click_button 'Update Post').last.         ---> added
+```
+- Cat, Paula
+1. Update Wiki and Readme file requirements (morning)
+
+- Asif, Gareth
+1. React implementation 
+     - Aim: [Views Mockup](https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/Views---Mockups)
+
+- Marius, Ed
+1. Definition CRUD in User 
+
