@@ -128,6 +128,11 @@ PG::UndefinedTable: ERROR:  relation "user_id" does not exist : ALTER TABLE "p
 - Gareth, Asif, Paula
 
 1. Likes user story
+```
+As a User
+So that I can agree with a post
+I want to be able to 'Like' it
+```
 ---
 # Day 7
 
