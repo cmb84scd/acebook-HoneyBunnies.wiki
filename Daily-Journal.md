@@ -118,3 +118,11 @@ PG::UndefinedTable: ERROR:  relation "user_id" does not exist : ALTER TABLE "p
 - Cat, Ed, Paula: 
 
 1. Link user and posts table
+
+---
+# Day 6
+
+### Morning
+
+React implementation -
+     - Mockup 
