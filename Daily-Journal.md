@@ -119,8 +119,17 @@ PG::UndefinedTable: ERROR:  relation "user_id" does not exist : ALTER TABLE "p
 
 1. Link user and posts table
 
+### Afternoon 
+
+-  Cat, Marius, Ed
+1. Fixed failing tests
+2. Fixed Rubocop
+
+- Gareth, Asif, Paula
+
+1. Likes user story
 ---
-# Day 6
+# Day 7
 
 ### Morning and afternoon
 
@@ -132,7 +141,7 @@ Solved issues/errors on features tests for the views files update and delete
        Ambiguous match, found 2 elements matching visible link "Update Post"
 ```
 ```
-all.(click_button 'Update Post').last.click        ---> added
+all(:link, 'Update Post').last.click       ---> added
 ```
 - Cat, Paula
 1. Update Wiki and Readme file requirements (morning)
