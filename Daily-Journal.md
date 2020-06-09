@@ -149,6 +149,7 @@ all(:link, 'Update Post').last.click       ---> added
 - Asif, Gareth, Cat, Paula (afternoon)
 1. React implementation 
      - Aim: [Views Mockup](https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/Views---Mockups)
+     - Useful links <https://github.com/shakacode/react_on_rails/blob/master/docs/basics/installation-into-an-existing-rails-app.md>
 
 - Marius, Ed
 1. Definition CRUD in User 
