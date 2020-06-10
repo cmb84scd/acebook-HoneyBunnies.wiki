@@ -159,3 +159,25 @@ all(:link, 'Update Post').last.click       ---> added
 - Marius, Ed
 1. Definition CRUD in User 
 
+---
+# Day 8
+
+### Morning
+
+- Cat, Paula
+```
+As a User
+I want to see the app deployed
+```
+1. Set up Travis 
+
+- Gareth
+
+1. React basics
+
+- Marius, Ed 
+```
+As a User
+So that I can show my face
+I want to be able to display my profile picture
+```
