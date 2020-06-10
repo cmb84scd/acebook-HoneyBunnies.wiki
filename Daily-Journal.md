@@ -162,7 +162,7 @@ all(:link, 'Update Post').last.click       ---> added
 ---
 # Day 8
 
-### Morning
+### Morning and Afternoon
 
 - Cat, Paula
 ```
@@ -174,9 +174,12 @@ I want to see the app deployed
      - <https://medium.com/full-taxx/how-to-setup-travis-ci-for-a-rails-application-78a453963300>
      - <https://docs.travis-ci.com/user/languages/ruby>
 
-- Gareth
+- Gareth, Asif, Paula (afternoon)
 
 1. React basics
+     - Render erb files/react: <https://www.youtube.com/watch?v=WzaZzruo32Y>, 
+     - React and Rails: How to render each Rails item as a React Component: <http://blog.katiewomersley.com/react-and-rails-how-to-render-each-rails-item-as-a-react-component/>, 
+     - How to convert a Rails (erb) view to React (jsx): <https://emersonthis.com/ideas/how-to-convert-a-rails-erb-view-to-react-jsx/>
 
 - Marius, Ed 
 ```
