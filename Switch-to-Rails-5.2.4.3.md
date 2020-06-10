@@ -16,6 +16,6 @@ rails active_storage:install
 
 rails db:migrate
 
-gem install activestorage-validator
+gem install activestorage-validator # [Link](https://github.com/aki77/activestorage-validator)
 
 rspec # to confirm all in order!!!
