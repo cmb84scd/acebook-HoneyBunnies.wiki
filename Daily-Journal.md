@@ -180,6 +180,7 @@ I want to see the app deployed
      - Render erb files/react: <https://www.youtube.com/watch?v=WzaZzruo32Y>, 
      - React and Rails: How to render each Rails item as a React Component: <http://blog.katiewomersley.com/react-and-rails-how-to-render-each-rails-item-as-a-react-component/>, 
      - How to convert a Rails (erb) view to React (jsx): <https://emersonthis.com/ideas/how-to-convert-a-rails-erb-view-to-react-jsx/>
+     - React.js - A guide for Rails developers: <https://www.airpair.com/reactjs/posts/reactjs-a-guide-for-rails-developers>
 
 - Marius, Ed 
 ```
