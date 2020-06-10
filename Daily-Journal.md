@@ -170,6 +170,7 @@ As a User
 I want to see the app deployed
 ```
 1. Set up Travis 
+     - links used: <https://medium.com/full-taxx/how-to-setup-travis-ci-for-a-rails-application-78a453963300>
 
 - Gareth
 
