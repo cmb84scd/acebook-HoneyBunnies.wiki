@@ -188,3 +188,4 @@ As a User
 So that I can show my face
 I want to be able to display my profile picture
 ```
+[Switch to Rails 5.2.4.3](https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/Switch-to-Rails-5.2.4.3) required 
