@@ -1,8 +1,6 @@
 Do the following steps:
 
-git fetch origin profile-picture
-
-git branch --set-upstream-to=origin/profile-picture
+ensure you are on master branch
 
 git pull
 
