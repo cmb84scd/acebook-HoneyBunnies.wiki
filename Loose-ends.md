@@ -1,4 +1,6 @@
-Set up S3 for Heroku deployment - Cat (this is so picture persist)
+- Set up S3 for Heroku deployment - Cat (this is so picture persist)
+- Ensure README is up to date
+
 ### Sign in page
 All fine :)
 
