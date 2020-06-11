@@ -205,7 +205,7 @@ Before:
 Link used:
 - [Integrating React and Rails](https://cognitiveclass.ai/blog/react-on-rails-tutorial-integrating-react-and-ruby-on-rails)
 
-### Afternoon (decided to focus on FE and app deployment)
+### Afternoon (decided to focus on FE, like feature and app deployment)
 
 - Marius, Ed
     - Bootstrap implementation for FE
@@ -214,3 +214,4 @@ Link used:
     - App deployment using Heroku. Visit <https://acebook-honeybunnies.herokuapp.com/>
 
 - Gareth 
+    - Enabled unlike feature when post is already liked by user
