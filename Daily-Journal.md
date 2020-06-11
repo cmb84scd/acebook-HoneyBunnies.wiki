@@ -208,9 +208,9 @@ Link used:
 ### Afternoon 
 
 - Marius, Ed
-Bootstrap implementation for FE
+    - Bootstrap implementation for FE
 
--Paula, Cat
-App deployment using Heroku. Visit <https://acebook-hunnybunnies.herokuapp.com/>
+- Paula, Cat
+    - App deployment using Heroku. Visit <https://acebook-hunnybunnies.herokuapp.com/>
 
--Gareth 
+- Gareth 
