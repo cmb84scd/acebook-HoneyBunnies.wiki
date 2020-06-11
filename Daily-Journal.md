@@ -189,3 +189,20 @@ So that I can show my face
 I want to be able to display my profile picture
 ```
 [Switch to Rails 5.2.4.3](https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/Switch-to-Rails-5.2.4.3) required 
+
+
+---
+# Day 9
+
+### Morning
+
+REACT IMPLEMENTATION as a group:
+
+Before:
+- brew install yarn 
+- Follow steps in the [link](https://github.com/shakacode/react_on_rails/blob/master/docs/basics/installation-into-an-existing-rails-app.md)
+
+Link used:
+- [Integrating React and Rails](https://cognitiveclass.ai/blog/react-on-rails-tutorial-integrating-react-and-ruby-on-rails)
+
+### Afternoon 
