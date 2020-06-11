@@ -205,12 +205,12 @@ Before:
 Link used:
 - [Integrating React and Rails](https://cognitiveclass.ai/blog/react-on-rails-tutorial-integrating-react-and-ruby-on-rails)
 
-### Afternoon 
+### Afternoon (decided to focus on FE and app deployment)
 
 - Marius, Ed
     - Bootstrap implementation for FE
 
 - Paula, Cat
-    - App deployment using Heroku. Visit <https://acebook-hunnybunnies.herokuapp.com/>
+    - App deployment using Heroku. Visit <https://acebook-honeybunnies.herokuapp.com/>
 
 - Gareth 
