@@ -215,3 +215,9 @@ Link used:
 
 - Gareth 
     - Enabled unlike feature when post is already liked by user
+
+# Day 10
+
+### Morning
+Loose
+https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/Loose-ends
