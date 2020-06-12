@@ -1,7 +1,7 @@
 - Set up S3 for Heroku deployment - Cat (this is so picture persist)
 - Ensure README is up to date
 
-### Sign in page
+### Sign up page
 All fine :)
 
 ### Login page
@@ -19,4 +19,5 @@ All fine :)
 - Friends names should be a link to their profile page
 
 ### Navbar
+- Add Sign up button and toggle with Sign In button
 - All posts/Profile buttons - when logged in you should only see the profile button when on the posts page and vice-versa
