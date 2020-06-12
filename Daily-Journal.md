@@ -219,5 +219,4 @@ Link used:
 # Day 10
 
 ### Morning
-Loose
-https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/Loose-ends
+Loose Ends <https://github.com/cmb84scd/acebook-HoneyBunnies/wiki/Loose-ends>
