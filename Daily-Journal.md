@@ -213,7 +213,7 @@ Link used:
 - Paula, Cat
     - App deployment using Heroku. Visit <https://acebook-honeybunnies.herokuapp.com/>
 
-- Gareth 
+- Gareth, Asif
     - Enabled unlike feature when post is already liked by user
 
 # Day 10
